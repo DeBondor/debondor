@@ -1,0 +1,322 @@
+{
+ "key": "c74f4a8a",
+ "stars": 54,
+ "contributions": 629,
+ "repos": 12,
+ "followers": 11,
+ "languages": [
+  [
+   "TypeScript",
+   224092
+  ],
+  [
+   "CSS",
+   13026
+  ],
+  [
+   "JavaScript",
+   5019
+  ],
+  [
+   "HTML",
+   3894
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 18,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 27,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "unisic",
+   "url": "https://github.com/unisic/unisic",
+   "text": "Screenshot & screen-recorder for Linux.",
+   "fork": false,
+   "stars": 76,
+   "language": "C++",
+   "topics": [
+    "linux",
+    "screenshot",
+    "wayland",
+    "linux-app",
+    "screen-recording"
+   ]
+  },
+  {
+   "name": "tuni",
+   "url": "https://github.com/unisic/tuni",
+   "text": "A native terminal workspace for Linux.",
+   "fork": false,
+   "stars": 8,
+   "language": "Rust",
+   "topics": [
+    "ghostty",
+    "gtk4",
+    "libadwaita",
+    "linux",
+    "rust",
+    "terminal"
+   ]
+  },
+  {
+   "name": "unimaps",
+   "url": "https://github.com/unisic/unimaps",
+   "text": "Live public transport map: Bielsko-Biała and Metropolia GZM",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": [
+    "gtfs",
+    "gtfs-realtime",
+    "leaflet",
+    "nextjs",
+    "transit"
+   ]
+  },
+  {
+   "name": "byd-unlocking-guide",
+   "url": "https://github.com/DeBondor/byd-unlocking-guide",
+   "text": "A guide for unlocking BYD vehicles.",
+   "fork": false,
+   "stars": 50,
+   "language": null,
+   "topics": [
+    "byd",
+    "guide",
+    "sideload",
+    "unlocking"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "byd-unlocking-guide",
+   "url": "https://github.com/DeBondor/byd-unlocking-guide",
+   "text": "A guide for unlocking BYD vehicles.",
+   "fork": false,
+   "stars": 50,
+   "language": null,
+   "topics": [
+    "byd",
+    "guide",
+    "sideload",
+    "unlocking"
+   ]
+  },
+  {
+   "name": "mee6.com.pl",
+   "url": "https://github.com/DeBondor/mee6.com.pl",
+   "text": "StartIT better",
+   "fork": false,
+   "stars": 3,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "portfolio",
+   "url": "https://github.com/DeBondor/portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "openOMSI",
+   "url": "https://github.com/DeBondor/openOMSI",
+   "text": "OMSI 2 recreated from scratch in Rust, compatible with every map and mod (requires the original OMSI 2)",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "os",
+   "url": "https://github.com/DeBondor/os",
+   "text": "Build System for the Sinty OS Root and Kernelcache",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "flathub",
+   "url": "https://github.com/DeBondor/flathub",
+   "text": "Issue tracker and new submissions",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "reclip",
+   "url": "https://github.com/DeBondor/reclip",
+   "text": "Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "polish-complete-filters",
+   "url": "https://github.com/DeBondor/polish-complete-filters",
+   "text": "Automatyczny agregator i deduplikator list filtrów adblock (uBlock Origin, AdGuard etc.) dla polskiego internetu",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "simrail.xyz",
+   "url": "https://github.com/DeBondor/simrail.xyz",
+   "text": "Landing page and tools of the simrail.xyz website",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "game",
+    "maps",
+    "nextjs",
+    "react",
+    "simrail",
+    "tools"
+   ]
+  },
+  {
+   "name": "pyrodactyl",
+   "url": "https://github.com/DeBondor/pyrodactyl",
+   "text": "Pyrodactyl is the Pterodactyl-based game server panel that's faster, smaller, safer, and more accessible than Pelican.",
+   "fork": true,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "Portal-Revolution-Polish",
+   "url": "https://github.com/DeBondor/Portal-Revolution-Polish",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "ReScript",
+   "topics": []
+  },
+  {
+   "name": "debondor",
+   "url": "https://github.com/DeBondor/debondor",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
