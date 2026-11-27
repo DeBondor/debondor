@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "login": "DeBondor",
+  "seed": "#FFD60A",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "socials"
+  ],
+  "hero": {
+    "greeting": "Hey, I'm",
+    "name": "DeBondor",
+    "subtitle": "Polish full-stack developer. Creating silly things.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Somewhere in Poland"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "Building Unisic"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "code",
+        "label": "TypeScript enjoyer & full-stack dev"
+      },
+      {
+        "icon": "dns",
+        "label": "Homelab tinkerer, self-hosting everything I can"
+      },
+      {
+        "icon": "brand:fedora",
+        "label": "Linux user (I use Fedora btw)"
+      },
+      {
+        "icon": "favorite",
+        "label": "Big fan of open source"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:fedora",
+            "label": "Fedora"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {
+      "unisic": {
+        "icon": "screenshot_monitor"
+      },
+      "unimaps": {
+        "icon": "directions_bus"
+      },
+      "byd-unlocking-guide": {
+        "icon": "electric_car"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/unisic"
+      },
+      {
+        "icon": "language",
+        "url": "https://unisic.app"
+      }
+    ],
+    "variant": "icon",
+    "fill": "tonal",
+    "shape": "cookie",
+    "card": false
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "rocket_launch",
+        "label": "unisic.app",
+        "url": "https://unisic.app",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
