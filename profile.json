@@ -18,7 +18,10 @@
     "buttons"
   ],
   "hidden": [
-    "socials"
+    "socials",
+    "projects",
+    "stats",
+    "streak"
   ],
   "hero": {
     "greeting": "Hey, I'm",
