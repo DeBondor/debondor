@@ -1,7 +1,7 @@
 {
- "key": "a0e793a6",
+ "key": "629386be",
  "stars": 56,
- "contributions": 786,
+ "contributions": 788,
  "repos": 13,
  "followers": 12,
  "languages": [
@@ -121,7 +121,7 @@
    "url": "https://github.com/unisic/unisic",
    "text": "Screenshot & screen-recorder for Linux.",
    "fork": false,
-   "stars": 79,
+   "stars": 80,
    "language": "C++",
    "topics": [
     "linux",
