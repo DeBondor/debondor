@@ -1,7 +1,7 @@
 {
- "key": "903d0ac7",
+ "key": "4b6639fd",
  "stars": 56,
- "contributions": 789,
+ "contributions": 790,
  "repos": 13,
  "followers": 12,
  "languages": [
@@ -23,43 +23,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -104,7 +67,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 7,
     "today": false
    },
@@ -131,8 +94,21 @@
    {
     "c": 0,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -145,7 +121,7 @@
    "url": "https://github.com/unisic/unisic",
    "text": "Screenshot & screen-recorder for Linux.",
    "fork": false,
-   "stars": 83,
+   "stars": 84,
    "language": "C++",
    "topics": [
     "linux",
