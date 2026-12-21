@@ -1,5 +1,5 @@
 {
- "key": "cfa85b70",
+ "key": "63710d31",
  "stars": 56,
  "contributions": 803,
  "repos": 13,
@@ -125,7 +125,7 @@
    "url": "https://github.com/unisic/unisic",
    "text": "Screenshot & screen-recorder for Linux.",
    "fork": false,
-   "stars": 87,
+   "stars": 88,
    "language": "C++",
    "topics": [
     "linux",
