@@ -1,25 +1,37 @@
 {
- "key": "1efc227f",
+ "key": "c9c77bd0",
  "stars": 58,
- "contributions": 824,
- "repos": 13,
+ "contributions": 1463,
+ "repos": 14,
  "followers": 12,
  "languages": [
+  [
+   "Rust",
+   25785766
+  ],
+  [
+   "Pascal",
+   586021
+  ],
+  [
+   "WGSL",
+   515570
+  ],
+  [
+   "C++",
+   283684
+  ],
   [
    "TypeScript",
    224092
   ],
   [
-   "CSS",
-   13026
+   "BitBake",
+   146044
   ],
   [
-   "JavaScript",
-   5019
-  ],
-  [
-   "HTML",
-   3894
+   "Python",
+   48176
   ]
  ],
  "days": [
@@ -109,34 +121,34 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 8,
     "day": 22,
     "today": false
    },
    {
-    "c": 0,
+    "c": 369,
     "day": 23,
     "today": false
    },
    {
-    "c": 13,
+    "c": 145,
     "day": 24,
     "today": false
    },
    {
-    "c": 8,
+    "c": 124,
     "day": 25,
     "today": false
    },
    {
-    "c": 0,
+    "c": 14,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 5,
   "longest": 7
  },
  "pins": [
@@ -248,6 +260,15 @@
    "fork": false,
    "stars": 1,
    "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "RuSzyna",
+   "url": "https://github.com/DeBondor/RuSzyna",
+   "text": "RuSzyna: a free railway simulator in Rust",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
