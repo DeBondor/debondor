@@ -1,7 +1,7 @@
 {
- "key": "cd290186",
+ "key": "93ef0cf1",
  "stars": 58,
- "contributions": 1153,
+ "contributions": 1154,
  "repos": 13,
  "followers": 12,
  "languages": [
@@ -109,11 +109,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
