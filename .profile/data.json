@@ -1,6 +1,6 @@
 {
- "key": "bb2326db",
- "stars": 59,
+ "key": "9d4d77c6",
+ "stars": 60,
  "contributions": 1949,
  "repos": 14,
  "followers": 12,
@@ -234,7 +234,7 @@
    "url": "https://github.com/DeBondor/RuSzyna",
    "text": "RuSzyna: a free railway simulator in Rust",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Rust",
    "topics": [
     "maszyna",
