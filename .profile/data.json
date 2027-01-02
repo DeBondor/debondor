@@ -1,21 +1,21 @@
 {
- "key": "de0a4faf",
+ "key": "ab990723",
  "stars": 60,
- "contributions": 1960,
+ "contributions": 2030,
  "repos": 14,
  "followers": 12,
  "languages": [
   [
    "Rust",
-   27587569
+   34158018
   ],
   [
    "WGSL",
-   520223
+   602455
   ],
   [
    "C++",
-   280547
+   292826
   ],
   [
    "TypeScript",
@@ -23,11 +23,11 @@
   ],
   [
    "Python",
-   48906
+   95899
   ],
   [
    "Lua",
-   23196
+   25239
   ],
   [
    "CSS",
@@ -126,26 +126,30 @@
     "today": false
    },
    {
-    "c": 28,
+    "c": 29,
     "day": 30,
     "today": false
    },
    {
-    "c": 4,
+    "c": 13,
     "day": 31,
     "today": false
    },
    {
-    "c": 11,
+    "c": 58,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 13,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 11,
-  "longest": 11
+  "current": 12,
+  "longest": 12
  },
  "pins": [
   {
@@ -153,7 +157,7 @@
    "url": "https://github.com/unisic/unisic",
    "text": "Screenshot & screen-recorder for Linux.",
    "fork": false,
-   "stars": 91,
+   "stars": 90,
    "language": "C++",
    "topics": [
     "linux",
